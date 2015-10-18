@@ -6,7 +6,11 @@ Adding plateform:
 cordova platform add android
 ```
 
-Then 
+Then to install on device
 ```
-cordova 
+cordova run android
 ```
+
+## To change the first page loading with the cordova logo
+
+Add in 
